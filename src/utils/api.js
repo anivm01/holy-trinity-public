@@ -28,24 +28,21 @@ export const fetchLatestBroadcast = async () => {
   return data;
 };
 
-export const fetchFeasts = async () => {
-  const currentDateTime = moment().format('YYYY-MM-DD HH:mm:ss');
+const fetchUpcomingFeasts = async (limit) => {
+  const currentDate = moment().format('YYYY-MM-DD');
   const { data } = await apiClient.get('/feasts/upcoming', {
     params: {
-      datetime: currentDateTime
+      date: currentDate,
+      limit,
     }
   });
   return data;
 };
 
+export const fetchFeasts = () => fetchUpcomingFeasts(8);
+
 export const fetchNextFeasts = async () => {
-  const currentDateTime = moment().format('YYYY-MM-DD HH:mm:ss');
-  const { data } = await apiClient.get('/feasts/next', {
-    params: {
-      datetime: currentDateTime
-    }
-  });
-  return data;
+  return fetchUpcomingFeasts(3);
 };
 
 export const fetchAnnouncement = async () => {
