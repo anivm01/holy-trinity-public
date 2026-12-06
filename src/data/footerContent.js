@@ -53,7 +53,7 @@ export const contacts = {
         {
             name: {
                 bg: "Фред Минков",
-                en: "Fred Minkov"
+                en: "Fred Meanchoff"
             },
             position: {
                 bg: "Ковчежник на Църковното Настоятелство",
