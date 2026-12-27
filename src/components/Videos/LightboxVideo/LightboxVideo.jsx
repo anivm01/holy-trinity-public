@@ -1,16 +1,14 @@
 import Modal from "../../UI/Modal/Modal";
 import "./LightboxVideo.scss";
 
-const LightboxVideo = ({ videoUrl, visible, setVisible }) => {
+const LightboxVideo = ({ videoUrl, visible, setVisible, title = "Video player" }) => {
   return (
-    <Modal visible={visible} setVisible={setVisible}>
+    <Modal media visible={visible} setVisible={setVisible} label={title}>
       <div className="video-wrapper">
         <iframe
-          width="100%"
-          height="400"
           src={visible ? `${videoUrl}?rel=0&autoplay=1` : ""}
-          title="Video player"
-          allow="autoplay; encrypted-media"
+          title={title}
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           allowFullScreen
         ></iframe>
       </div>

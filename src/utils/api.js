@@ -66,3 +66,27 @@ export const fetchVideos = async () => {
   return data;
 };
 
+const publishedNews = axios.create({
+  baseURL: process.env.REACT_APP_API_URL || "https://ourholytrinitymbc.com/holy-trinity-api",
+});
+
+export const isPublishedPost = (post) =>
+  post.status === "published" && Date.parse(post.publish_date) <= Date.now();
+
+export const fetchCommunityNews = async ({ pageParam = 1, signal }) => {
+  const { data } = await publishedNews.get("/community-news/published", {
+    params: { page: pageParam, limit: 10 },
+    signal,
+  });
+  return data;
+};
+
+export const fetchCommunityNewsPost = async ({ queryKey, signal }) => {
+  const [, slug] = queryKey;
+  const { data } = await publishedNews.get(
+    `/community-news/published/${encodeURIComponent(slug)}`,
+    { signal }
+  );
+  return data.data;
+};
+

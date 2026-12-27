@@ -14,6 +14,7 @@ import ContactPage from "./pages/ContactPage/ContactPage";
 import ParishPriestPage from "./pages/ParishPriestPage/ParishPriestPage";
 import FeastsPage from "./pages/FeastsPage/FeastsPage";
 import VideosPage from "./pages/VideosPage/VideosPage";
+import CommunityNewsPage from "./pages/CommunityNewsPage/CommunityNewsPage";
 
 function App() {
   return (
@@ -22,6 +23,8 @@ function App() {
         <Header />
         <Routes>
           <Route path="/" element={<HomePage />} />
+          <Route path="/community-news" element={<CommunityNewsPage />} />
+          <Route path="/community-news/:slug" element={<CommunityNewsPage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/in-memoriam" element={<InMemoriamPage />} />
           <Route path="/in-memoriam/:id" element={<ObituaryFull />} />

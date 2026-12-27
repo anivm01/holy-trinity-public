@@ -5,6 +5,11 @@ export const menuItems = [
         link: "/"
     },
     {
+        en: "Community News",
+        bg: "Новини",
+        link: "/community-news"
+    },
+    {
         en: "Videos",
         bg: "Видеота",
         link: "/videos"

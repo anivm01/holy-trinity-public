@@ -47,9 +47,10 @@
         @include desktop {
             display: flex;
             flex-direction: row;
-            gap: 1rem;
+            gap: .5rem;
             position: static;
             border: none;
+            align-items: center;
         }
 
     }

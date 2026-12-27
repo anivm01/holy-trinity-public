@@ -16,7 +16,7 @@ const BookModal = ({ title, contentArray }) => {
         <BookIcon />
         <h4 className="book-modal__title">{title}</h4>
       </button>
-      <Modal visible={popupVisible} setVisible={setPopupVisible}>
+      <Modal visible={popupVisible} setVisible={setPopupVisible} label={title}>
         <main className="book-modal__main">
           {contentArray.map((single) => {
             return <p>{single}</p>;
