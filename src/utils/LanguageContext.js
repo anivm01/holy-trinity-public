@@ -16,7 +16,9 @@ export const useLanguageUpdate = () => {
 
 
 export const LanguageProvider = ({children}) => {
-    const [language, setLanguage] = useState('en')
+    const [language, setLanguage] = useState(() =>
+        new URLSearchParams(window.location.search).get('lang') === 'bg' ? 'bg' : 'en'
+    )
 
     const changeLanguage = () => {
         if(language === 'en'){

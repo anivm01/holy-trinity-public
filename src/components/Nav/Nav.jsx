@@ -21,7 +21,7 @@ const Nav = () => {
               <NavLink
                 to={item.link}
                 className="nav__link"
-                onClick={() => setIsOpen(!isOpen)}
+                onClick={() => setIsOpen(false)}
               >
                 {item[language]}
               </NavLink>
