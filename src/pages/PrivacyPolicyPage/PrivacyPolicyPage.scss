@@ -1,0 +1,53 @@
+@use "../../partials/colors" as *;
+
+.privacy-policy {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: clamp(1.5rem, 4vw, 3rem) clamp(1rem, 4vw, 2rem) 4rem;
+  font-size: clamp(1rem, .95rem + .2vw, 1.0625rem);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+
+  header, h2, a, strong {
+    color: $wine-red;
+  }
+
+  article + article {
+    margin-top: 3rem;
+  }
+
+  h1, h2 {
+    line-height: 1.25;
+    text-wrap: balance;
+  }
+
+  h1 {
+    font-size: clamp(1.8rem, 4vw, 2.375rem);
+  }
+
+  h2 {
+    margin-top: 1.75em;
+    font-size: clamp(1.25rem, 2.5vw, 1.45rem);
+  }
+
+  p, ul {
+    margin-top: .8em;
+  }
+
+  ul {
+    padding-inline-start: 1.35em;
+  }
+
+  li + li {
+    margin-top: .45em;
+  }
+
+  a {
+    text-decoration: underline;
+    text-underline-offset: .15em;
+
+    &:hover, &:focus-visible {
+      text-decoration-thickness: 2px;
+    }
+  }
+}

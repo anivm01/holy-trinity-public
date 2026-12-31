@@ -11,6 +11,7 @@ import Footer from "./components/Footer/Footer";
 import DonationsPage from "./pages/DonationsPage/DonationsPage";
 import HallPage from "./pages/HallPage/HallPage";
 import ContactPage from "./pages/ContactPage/ContactPage";
+import PrivacyPolicyPage from "./pages/PrivacyPolicyPage/PrivacyPolicyPage";
 import ParishPriestPage from "./pages/ParishPriestPage/ParishPriestPage";
 import FeastsPage from "./pages/FeastsPage/FeastsPage";
 import VideosPage from "./pages/VideosPage/VideosPage";
@@ -31,6 +32,7 @@ function App() {
           <Route path="/donations" element={<DonationsPage />} />
           <Route path="/hall" element={<HallPage />} />
           <Route path="/contact" element={<ContactPage />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
           <Route path="/parish-priest" element={<ParishPriestPage />} />
           <Route path="/feasts" element={<FeastsPage />} />
           <Route path="/videos" element={<VideosPage />} />
