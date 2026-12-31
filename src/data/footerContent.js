@@ -76,7 +76,7 @@ export const buttons = {
 
 export const socialLinks = {
     youtube: "https://www.youtube.com/@celebrationatholytrinitych4006",
-    facebook: "https://www.facebook.com/ourholytrinity",
+    facebook: "https://www.facebook.com/HolyTrinityMacedonoBulgarianChurchToronto",
     gmail: "mailto:contact@ourholytrinitymbc.com"
 }
 
