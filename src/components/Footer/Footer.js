@@ -78,6 +78,12 @@ function Footer() {
             <NavLink to="/hall" className="footer__link">
               {footerContent.buttons.learnMore[language]}
             </NavLink>
+            <NavLink
+              className="footer__privacy"
+              to={language === "bg" ? "/privacy-policy?lang=bg" : "/privacy-policy"}
+            >
+              {footerContent.buttons.privacyPolicy[language]}
+            </NavLink>
           </div>
         </div>
       </div>

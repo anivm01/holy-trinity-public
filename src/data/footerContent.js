@@ -64,6 +64,10 @@ export const contacts = {
 }
 
 export const buttons = {
+    privacyPolicy: {
+        en: "Privacy Policy",
+        bg: "Политика за поверителност"
+    },
     contactUs: {
         bg: "Пишете ни",
         en: "Contact Us"
